@@ -124,12 +124,6 @@ L'architecture est déployée sur Kubernetes avec les namespaces suivants :
 | Nom & Prenom |
 |-----|
 | Mohamed Amine Dridi |
-| Mohamed Aziz Benboubaker | 
-| Oussama Ajlani | 
-| Mazen Haouari | 
-| Oussama Haddadi |
-| Yazid dhouioui |  
-
 ---
 
 *Ce document fait partie de la documentation technique de l'architecture DeepSeek et est maintenu par l'équipe d'architecture système.*
